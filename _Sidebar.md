@@ -1,3 +1,3 @@
 ## Unity Voxel Engine
-[Index](Home)
-[Technical Features](Techspecs)
+- [Index](Home)
+- [Technical Features](Techspecs)
